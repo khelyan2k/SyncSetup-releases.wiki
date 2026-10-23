@@ -1,4 +1,4 @@
-[⬇️ Download / Télécharger](https://github.com/khelyan2k/SyncSetup-releases/latest)
+[⬇️ Download / Télécharger](https://github.com/khelyan2k/SyncSetup-releases/releases/latest)
 
 ---
 
