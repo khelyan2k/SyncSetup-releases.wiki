@@ -1,0 +1,1 @@
+**SyncSetup** — free Windows app manager / gestionnaire de logiciels Windows gratuit · [Releases](https://github.com/khelyan2k/SyncSetup-releases/releases) · [Issues](https://github.com/khelyan2k/SyncSetup-releases/issues) · Discord: `.khelyan`
