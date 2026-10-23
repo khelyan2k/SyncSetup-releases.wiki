@@ -1,0 +1,66 @@
+# 📦 Catalogue et installation
+
+![Catalogue](https://raw.githubusercontent.com/khelyan2k/SyncSetup-releases/main/assets/screenshots/fr/02-catalog.png)
+
+## Le catalogue
+
+**314 logiciels choisis**, chacun avec une description, une note, son éditeur et ses liens officiels, classés par catégorie : navigateurs, jeux, communication, développement, audio, montage vidéo, multimédia, graphisme, IA, sécurité, pilotes, utilitaires, productivité, stockage en ligne, réseau et accès distant, impression 3D, composants et runtimes, mods.
+
+- **Recherchez** avec `Ctrl` + `F` (les accents ne comptent pas).
+- **Filtrez** par catégorie ou par état (installé, non installé, mise à jour disponible…), en grille ou en liste.
+- Cliquez sur une carte pour ouvrir la **fiche du logiciel** : détails, dépendances, versions, liens.
+
+## D'où viennent les logiciels
+
+SyncSetup n'héberge ni ne reconditionne aucun installateur. Chaque logiciel s'installe via :
+
+| Source | Comment |
+|---|---|
+| **winget** | Le gestionnaire de paquets de Microsoft — télécharge l'installateur de l'éditeur et vérifie son empreinte |
+| **Microsoft Store** | Pour les logiciels publiés sur le Store, quand vous préférez cette édition |
+| **Installateur de l'éditeur** | Rarement, téléchargé chez l'éditeur, avec **vérification de sa signature numérique** avant lancement |
+| **Script officiel** | Les mods (Spicetify, BetterDiscord…) utilisent la commande d'installation de leur propre projet |
+
+Chaque résultat est **vérifié après coup** : un logiciel n'est annoncé installé qu'une fois détecté sur votre PC.
+
+## Site officiel ou Microsoft Store
+
+23 logiciels existent à la fois chez l'éditeur et sur le Microsoft Store (éditeur vérifié). À l'installation, SyncSetup vous demande quelle édition vous voulez et peut retenir votre choix (**Paramètres › Mises à jour et versions › Installation des logiciels**). L'édition Store est détectée même si vous l'avez installée vous-même.
+
+## Versions et canaux
+
+Sur la fiche d'un logiciel, vous pouvez :
+
+- choisir un **canal** — stable, bêta, nightly, ESR, LTS… (le plus stable est recommandé) ;
+- installer une **version précise** publiée sur winget, y compris une plus ancienne ;
+- **épingler** une version pour qu'elle ne soit jamais mise à jour.
+
+## Dépendances
+
+Certains logiciels en demandent d'autres (un runtime .NET, Visual C++…). La fiche les affiche comme **requises**, **recommandées** ou **facultatives**, avec leur état. Les dépendances requises sont installées d'abord, automatiquement.
+
+## Mods
+
+La catégorie **Mods** ajoute des fonctions à des logiciels que vous avez déjà :
+
+| Mod | Pour |
+|---|---|
+| **Spicetify** | Spotify — thèmes, extensions, Marketplace |
+| **Vencord**, **Equicord**, **BetterDiscord** | Discord — plugins et thèmes |
+
+Après une mise à jour de Spotify ou de Discord, le mod est en général retiré par l'application elle-même. SyncSetup le remarque et propose **Réparer** (en arrière-plan). Cochez **« Réappliquer automatiquement après une mise à jour de Spotify / Discord »** sur la fiche du mod et c'est fait pour vous.
+
+> [!WARNING]
+> Les mods ne sont pas approuvés par Spotify ni par Discord. Utilisez-les à vos risques.
+
+## Raccourcis web
+
+Quelques services n'ont pas d'application Windows (YouTube, Messenger, HBO Max…). Pour eux, SyncSetup crée un **raccourci web** clairement indiqué (`Nom (web)`) dans le menu Démarrer et sur le Bureau. Rien n'est installé.
+
+## Plusieurs installations à la fois
+
+Vous pouvez mettre autant d'opérations que vous voulez dans la file. SyncSetup en lance **plusieurs en même temps quand c'est sans risque** (applications du Store, logiciels portables, la plupart des installateurs modernes) et garde les autres dans l'ordre — jamais deux installations Windows Installer (MSI) ensemble, car Windows ne le permet pas.
+
+---
+
+Suite : **[[Mises à jour|Mises-à-jour]] →**
