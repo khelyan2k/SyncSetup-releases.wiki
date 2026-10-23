@@ -24,7 +24,7 @@ Guides, answers and troubleshooting for SyncSetup.</p>
 
 | Guide | What you'll learn |
 |---|---|
-| 📦 **[[Catalogue and installing apps|Catalogue-and-installing-apps]]** | Find an app, pick a version or the Microsoft Store edition, install mods |
+| 📦 **[Catalogue and installing apps](https://github.com/khelyan2k/SyncSetup-releases/wiki/Catalogue-and-installing-apps)** | Find an app, pick a version or the Microsoft Store edition, install mods |
 | 🔄 **[[Updates]]** | Update everything, reminders, scheduled maintenance, ignored versions |
 | 🖥️ **[[Installed apps|Installed-apps]]** | Repair, uninstall, “Other programs”, “Close and retry” |
 | 🧰 **[[Packages and profiles|Packages-and-profiles]]** | winget, Scoop, Chocolatey, pip, npm… and app lists for a new PC |
