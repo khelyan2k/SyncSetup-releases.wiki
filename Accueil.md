@@ -24,7 +24,7 @@ Guides, réponses et dépannage pour SyncSetup.</p>
 
 | Guide | Vous y apprendrez |
 |---|---|
-| 📦 **[[Catalogue et installation|Catalogue-et-installation]]** | Trouver un logiciel, choisir une version ou l'édition Microsoft Store, installer des mods |
+| 📦 **[[Catalogue et installation|Catalogue et installation]]** | Trouver un logiciel, choisir une version ou l'édition Microsoft Store, installer des mods |
 | 🔄 **[[Mises à jour|Mises-à-jour]]** | Tout mettre à jour, rappels, maintenance planifiée, versions ignorées |
 | 🖥️ **[[Logiciels installés|Logiciels-installés]]** | Réparer, désinstaller, « Autres programmes », « Fermer et réessayer » |
 | 🧰 **[[Paquets et profils|Paquets-et-profils]]** | winget, Scoop, Chocolatey, pip, npm… et listes de logiciels pour un nouveau PC |
