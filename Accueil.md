@@ -15,9 +15,9 @@ Guides, réponses et dépannage pour SyncSetup.</p>
 
 | | |
 |---|---|
-| 📥 **[[Installer SyncSetup|Installer-SyncSetup]]** | Télécharger, installer, et que faire si Windows affiche un avertissement |
-| 👋 **[[Premiers pas|Premiers-pas]]** | Vos cinq premières minutes avec SyncSetup |
-| ❓ **[[Questions fréquentes|Questions-fréquentes]]** | Les questions les plus posées |
+| 📥 **[[Installer SyncSetup|Installer SyncSetup]]** | Télécharger, installer, et que faire si Windows affiche un avertissement |
+| 👋 **[[Premiers pas|Premiers pas]]** | Vos cinq premières minutes avec SyncSetup |
+| ❓ **[[Questions fréquentes|Questions fréquentes]]** | Les questions les plus posées |
 | 🛠️ **[[Dépannage]]** | Quelque chose n'a pas marché ? C'est par ici |
 
 ## 📚 Guides
