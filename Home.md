@@ -16,7 +16,7 @@ Guides, answers and troubleshooting for SyncSetup.</p>
 | | |
 |---|---|
 | 📥 **[Installing SyncSetup](https://github.com/khelyan2k/SyncSetup-releases/wiki/Installing-SyncSetup)** | Download, install, and what to do if Windows shows a warning |
-| 👋 **[[Getting started|Getting-started]]** | Your first five minutes with SyncSetup |
+| 👋 **[[Getting started|](https://github.com/khelyan2k/SyncSetup-releases/wiki/Getting-started)]** | Your first five minutes with SyncSetup |
 | ❓ **[[FAQ]]** | The questions people ask most |
 | 🛠️ **[[Troubleshooting]]** | Something didn't work? Start here |
 
