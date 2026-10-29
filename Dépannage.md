@@ -12,7 +12,7 @@ Commencez par la page **Journal** (`Ctrl` + `J`) : chaque opération y est enreg
 |---|---|---|
 | `0x8A15002D` | L'installateur n'a pas passé le contrôle de sécurité de winget — souvent un antivirus ou une règle du PC, parfois un éditeur qui a changé son fichier | Vérifiez votre antivirus, réessayez plus tard |
 | `0x8A150014` | Aucun paquet installé ne correspond | Le logiciel n'est déjà plus là : SyncSetup le vérifie et l'indique désinstallé |
-| `0x8A15008E` | La mise à jour utilise une autre technologie d'installation | SyncSetup passe par l'outil de l'éditeur ou propose **Migrer vers la nouvelle version** (voir [[Mises à jour|Mises-à-jour]]) |
+| `0x8A15008E` | La mise à jour utilise une autre technologie d'installation | SyncSetup passe par l'outil de l'éditeur ou propose **Migrer vers la nouvelle version** (voir [Mises à jour](https://github.com/khelyan2k/SyncSetup-releases/wiki/Mises-%C3%A0-jour)) |
 | `0x8A150056` | L'installateur refuse les droits administrateur | SyncSetup le relance avec vos droits normaux |
 | `1603` | Windows Installer : échec général | Fermez le logiciel, redémarrez si une mise à jour l'attend, réessayez |
 | `1618` | Une autre installation est déjà en cours | SyncSetup attend et réessaie tout seul |
@@ -102,6 +102,13 @@ Windows ne liste plus le logiciel, mais un de ses fichiers ou winget le voit enc
 <br />
 
 Rouvrez SyncSetup : le bandeau **Migration interrompue** indique ce qui reste ; cliquez sur **Reprendre**. Les logiciels installés entre-temps comptent comme faits. Voir [[Sauvegardes et transfert|Sauvegardes-et-transfert]].
+</details>
+
+<details>
+<summary><b>Un bandeau « Fonctionnement dégradé » s'affiche</b></summary>
+<br />
+
+Une partie indispensable de SyncSetup (Windows et PowerShell, catalogue, winget…) ne répond pas. Ouvrez **Paramètres › Système › État des composants** : la raison y est indiquée, avec **Revérifier**. Le reste de SyncSetup continue de fonctionner ; seules les fonctions qui dépendent de cette partie sont indisponibles.
 </details>
 
 ## Toujours bloqué ?

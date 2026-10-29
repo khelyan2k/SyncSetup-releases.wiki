@@ -24,16 +24,16 @@ Guides, answers and troubleshooting for SyncSetup.</p>
 
 | Guide | What you'll learn |
 |---|---|
-| 📦 **[[Catalogue and installing apps|Catalogue-and-installing-apps]]** | Find an app, pick a version or the Microsoft Store edition, install mods |
+| 📦 **[Catalogue and installing apps](https://github.com/khelyan2k/SyncSetup-releases/wiki/Catalogue-and-installing-apps)** | Find an app, pick a version or the Microsoft Store edition, install mods |
 | 🔄 **[[Updates]]** | Update everything, reminders, scheduled maintenance, postponed versions, going back |
-| 🖥️ **[[Installed apps|Installed-apps]]** | Launch, repair, uninstall (one or several), “Other programs”, “Close and retry” |
-| 🧰 **[[Packages and profiles|Packages-and-profiles]]** | winget, Scoop, Chocolatey, pip, npm… and app lists for a new PC |
-| 💾 **[[Backups and transfer|Backups-and-transfer]]** | Back up browsers, apps and games, restore them, move to a new PC, import from winget or UniGetUI |
+| 🖥️ **[Installed apps](https://github.com/khelyan2k/SyncSetup-releases/wiki/Installed-apps)** | Launch, repair, uninstall (one or several), “Other programs”, “Close and retry” |
+| 🧰 **[Packages and profiles](https://github.com/khelyan2k/SyncSetup-releases/wiki/Packages-and-profiles)** | winget, Scoop, Chocolatey, pip, npm… and app lists for a new PC |
+| 💾 **[Backups and transfer](https://github.com/khelyan2k/SyncSetup-releases/wiki/Backups-and-transfer)** | Back up browsers, apps and games, restore them, move to a new PC, import from winget or UniGetUI |
 | ⚡ **[[Optimization]]** | “Optimize now”, startup apps, hardware, drivers and Bluetooth battery |
-| 🎨 **[[Settings and personalization|Settings-and-personalization]]** | Themes, language, notifications, administrator mode, keyboard shortcuts |
-| 💬 **[[Recommendation assistant|Recommendation-assistant]]** | Describe what you want to do, get apps suited to your PC — 100% offline |
-| ⌨️ **[[Command line|Command-line]]** | `syncsetup.cmd` for advanced users and scripts |
-| 🔒 **[[Privacy and security|Privacy-and-security]]** | Where your data lives, what SyncSetup connects to, what it never copies |
+| 🎨 **[Settings and personalization](https://github.com/khelyan2k/SyncSetup-releases/wiki/Settings-and-personalization)** | Themes, language, notifications, administrator mode, keyboard shortcuts |
+| 💬 **[Recommendation assistant](https://github.com/khelyan2k/SyncSetup-releases/wiki/Recommendation-assistant)** | Describe what you want to do, get apps suited to your PC — 100% offline |
+| ⌨️ **[Command line](https://github.com/khelyan2k/SyncSetup-releases/wiki/Command-line)** | `syncsetup.cmd` for advanced users and scripts |
+| 🔒 **[Privacy and security](https://github.com/khelyan2k/SyncSetup-releases/wiki/Privacy-and-security)** | Where your data lives, what SyncSetup connects to, what it never copies |
 
 ---
 

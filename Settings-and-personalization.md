@@ -20,6 +20,8 @@ A notification centre inside the app, plus Windows notifications. Choose **which
 
 **Low battery (Bluetooth)**: alert thresholds for devices that report their battery to Windows (20 % and 10 % by default, up to four thresholds between 1 and 95 %). See [Optimization › Hardware](https://github.com/khelyan2k/SyncSetup-releases/wiki/Optimization#hardware).
 
+**Battery bubbles (Bluetooth)**: show them, grouped or one per device, and choose the devices. See [Optimization › Bluetooth](https://github.com/khelyan2k/SyncSetup-releases/wiki/Optimization#bluetooth).
+
 ## Updates and versions
 
 - **Software installation**: official site or Microsoft Store by default; installs, updates and uninstalls **silent** (default) or **with the installer's window** so you pick its options yourself. Automatic maintenance always stays silent.
@@ -52,7 +54,8 @@ Version information, diagnostics, and **SyncSetup maintenance**:
 
 - **Repair SyncSetup** — checks and fixes its data, settings, files, caches, winget and Windows integration.
 - **Reset SyncSetup** — back to default settings, or erase all data (a backup is made first).
-- **Recommendation assistant** — keep or not the history of your questions (stored on this PC only), and clear it. See [[Recommendation assistant|Recommendation-assistant]].
+- **Component status** — the real state of each part of SyncSetup (Windows and PowerShell, catalogue, winget, updates, Bluetooth…), with the reason and **Check again**. If an essential part is down, a **Degraded operation** banner says so.
+- **Recommendation assistant** — show or hide its bubble, reset its position, keep or not the history of your questions (stored on this PC only), and clear it. See [[Recommendation assistant|Recommendation-assistant]].
 
 ## Keyboard shortcuts
 

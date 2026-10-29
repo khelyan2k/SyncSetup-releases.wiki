@@ -4,10 +4,11 @@
 
 ## Le catalogue
 
-**478 logiciels choisis**, chacun avec une description, une note, son éditeur et ses liens officiels, classés par catégorie : navigateurs, jeux, communication, développement, audio, montage vidéo, multimédia, graphisme, IA, sécurité, pilotes, utilitaires, productivité, stockage en ligne, réseau et accès distant, impression 3D, composants et runtimes, mods.
+**478 logiciels choisis**, chacun avec une description, une note, son éditeur et ses liens officiels, classés en 40 catégories et 7 groupes : Internet et communication (navigateurs, messagerie, VPN, stockage en ligne…), Multimédia et création (films et séries, musique, montage vidéo, streaming, photo, 3D…), Travail et études (bureautique, PDF, notes, IA…), Jeux (jeux, lanceurs, outils pour joueurs, émulation, mods), Développement (outils, composants et runtimes) et Système et sécurité (antivirus, mots de passe, pilotes, périphériques, fichiers, disques…).
 
 - **Recherchez** avec `Ctrl` + `F` (les accents ne comptent pas).
-- **Filtrez** par catégorie ou par état (installé, non installé, mise à jour disponible…), en grille ou en liste.
+- **Filtrez** par groupe (Internet et communication, Multimédia et création, Travail et études, Jeux, Développement, Système et sécurité), puis par l'une de ses catégories — 40 au total, chacune avec son nombre de logiciels ; un logiciel peut être dans plusieurs (OBS : streaming et montage vidéo). Filtrez aussi par état (installé, non installé, mise à jour disponible…), en grille ou en liste.
+- La **recherche** trouve aussi par catégorie : « torrent », « VPN », « montage ».
 - Cliquez sur une carte pour ouvrir la **fiche du logiciel** : détails, dépendances, versions, liens.
 - La **Fiche technique** indique la source (identifiant winget, Store, site de l'éditeur…), si l'installation silencieuse est possible, le type d'installateur, l'hôte de téléchargement, l'empreinte SHA-256 publiée, la licence et la date de la dernière vérification de la fiche. Ce qui est inconnu n'est pas affiché.
 - Les logiciels installés ont un bouton **Lancer** quand SyncSetup trouve un moyen sûr de les ouvrir.

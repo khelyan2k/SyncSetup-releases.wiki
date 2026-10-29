@@ -20,6 +20,8 @@ Un centre de notifications dans l'application, plus les notifications Windows. C
 
 **Batterie faible (Bluetooth)** : seuils d'alerte pour les appareils qui transmettent leur batterie à Windows (20 % et 10 % par défaut, jusqu'à quatre seuils entre 1 et 95 %). Voir [Optimisation › Matériel](https://github.com/khelyan2k/SyncSetup-releases/wiki/Optimisation#matériel).
 
+**Bulles de batterie (Bluetooth)** : les afficher, regroupées ou une par appareil, et choisir les appareils. Voir [Optimisation › Bluetooth](https://github.com/khelyan2k/SyncSetup-releases/wiki/Optimisation#bluetooth).
+
 ## Mises à jour et versions
 
 - **Installation des logiciels** : site officiel ou Microsoft Store par défaut ; installations, mises à jour et désinstallations **silencieuses** (par défaut) ou **avec la fenêtre de l'installateur** pour choisir vous-même ses options. La maintenance automatique reste toujours silencieuse.
@@ -52,7 +54,8 @@ Informations de version, diagnostic, et **Entretien de SyncSetup** :
 
 - **Réparer SyncSetup** — vérifie et corrige ses données, paramètres, fichiers, caches, winget et l'intégration à Windows.
 - **Réinitialiser SyncSetup** — revenir aux réglages par défaut, ou effacer toutes les données (une sauvegarde est faite avant).
-- **Assistant de recommandation** — garder ou non l'historique de vos questions (sur ce PC seulement), et l'effacer. Voir [[Assistant de recommandation|Assistant-de-recommandation]].
+- **État des composants** — l'état réel de chaque partie de SyncSetup (Windows et PowerShell, catalogue, winget, mises à jour, Bluetooth…), avec la raison et **Revérifier**. Si une partie indispensable est en panne, un bandeau **Fonctionnement dégradé** le signale.
+- **Assistant de recommandation** — afficher ou masquer sa bulle, la replacer, garder ou non l'historique de vos questions (sur ce PC seulement), et l'effacer. Voir [[Assistant de recommandation|Assistant-de-recommandation]].
 
 ## Raccourcis clavier
 

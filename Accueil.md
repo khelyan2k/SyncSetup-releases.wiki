@@ -24,16 +24,16 @@ Guides, réponses et dépannage pour SyncSetup.</p>
 
 | Guide | Vous y apprendrez |
 |---|---|
-| 📦 **[[Catalogue et installation|Catalogue-et-installation]]** | Trouver un logiciel, choisir une version ou l'édition Microsoft Store, installer des mods |
-| 🔄 **[[Mises à jour|Mises-à-jour]]** | Tout mettre à jour, rappels, maintenance planifiée, reports, retour arrière |
-| 🖥️ **[[Logiciels installés|Logiciels-installés]]** | Lancer, réparer, désinstaller (un ou plusieurs), « Autres programmes », « Fermer et réessayer » |
-| 🧰 **[[Paquets et profils|Paquets-et-profils]]** | winget, Scoop, Chocolatey, pip, npm… et listes de logiciels pour un nouveau PC |
-| 💾 **[[Sauvegardes et transfert|Sauvegardes-et-transfert]]** | Sauvegarder navigateurs, applications et jeux, les restaurer, passer à un nouveau PC, importer depuis winget ou UniGetUI |
+| 📦 **[Catalogue et installation](https://github.com/khelyan2k/SyncSetup-releases/wiki/Catalogue-et-installation)** | Trouver un logiciel, choisir une version ou l'édition Microsoft Store, installer des mods |
+| 🔄 **[Mises à jour](https://github.com/khelyan2k/SyncSetup-releases/wiki/Mises-%C3%A0-jour)** | Tout mettre à jour, rappels, maintenance planifiée, reports, retour arrière |
+| 🖥️ **[Logiciels installés](https://github.com/khelyan2k/SyncSetup-releases/wiki/Logiciels-install%C3%A9s)** | Lancer, réparer, désinstaller (un ou plusieurs), « Autres programmes », « Fermer et réessayer » |
+| 🧰 **[Paquets et profils](https://github.com/khelyan2k/SyncSetup-releases/wiki/Paquets-et-profils)** | winget, Scoop, Chocolatey, pip, npm… et listes de logiciels pour un nouveau PC |
+| 💾 **[Sauvegardes et transfert](https://github.com/khelyan2k/SyncSetup-releases/wiki/Sauvegardes-et-transfert)** | Sauvegarder navigateurs, applications et jeux, les restaurer, passer à un nouveau PC, importer depuis winget ou UniGetUI |
 | ⚡ **[[Optimisation]]** | « Optimiser maintenant », démarrage, matériel, pilotes et batterie Bluetooth |
-| 🎨 **[[Paramètres et personnalisation|Paramètres-et-personnalisation]]** | Thèmes, langue, notifications, mode administrateur, raccourcis clavier |
-| 💬 **[[Assistant de recommandation|Assistant-de-recommandation]]** | Décrivez ce que vous voulez faire, obtenez des logiciels adaptés à votre PC — 100 % hors connexion |
-| ⌨️ **[[Ligne de commande|Ligne-de-commande]]** | `syncsetup.cmd` pour les utilisateurs avancés et les scripts |
-| 🔒 **[[Confidentialité et sécurité|Confidentialité-et-sécurité]]** | Où sont vos données, à quoi SyncSetup se connecte, ce qu'il ne copie jamais |
+| 🎨 **[Paramètres et personnalisation](https://github.com/khelyan2k/SyncSetup-releases/wiki/Param%C3%A8tres-et-personnalisation)** | Thèmes, langue, notifications, mode administrateur, raccourcis clavier |
+| 💬 **[Assistant de recommandation](https://github.com/khelyan2k/SyncSetup-releases/wiki/Assistant-de-recommandation)** | Décrivez ce que vous voulez faire, obtenez des logiciels adaptés à votre PC — 100 % hors connexion |
+| ⌨️ **[Ligne de commande](https://github.com/khelyan2k/SyncSetup-releases/wiki/Ligne-de-commande)** | `syncsetup.cmd` pour les utilisateurs avancés et les scripts |
+| 🔒 **[Confidentialité et sécurité](https://github.com/khelyan2k/SyncSetup-releases/wiki/Confidentialit%C3%A9-et-s%C3%A9curit%C3%A9)** | Où sont vos données, à quoi SyncSetup se connecte, ce qu'il ne copie jamais |
 
 ---
 

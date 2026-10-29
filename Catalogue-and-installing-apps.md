@@ -4,10 +4,11 @@
 
 ## The catalogue
 
-**478 hand-picked apps**, each with a description, rating, publisher and official links, sorted into categories: browsers, games, communication, development, audio, video editing, multimedia, graphics, AI, security, drivers, utilities, productivity, cloud storage, networking & remote access, 3D printing, runtimes and mods.
+**478 hand-picked apps**, each with a description, rating, publisher and official links, sorted into 40 categories and 7 groups: Internet and communication (browsers, messaging, VPNs, cloud storage…), Media and creation (films and series, music, video editing, streaming, photos, 3D…), Work and study (office, PDF, notes, AI…), Games (games, launchers, gamer tools, emulation, mods), Development (tools, components and runtimes) and System and security (antivirus, passwords, drivers, peripherals, files, drives…).
 
 - **Search** with `Ctrl` + `F` (accents don't matter).
-- **Filter** by category or state (installed, not installed, update available…), and switch between grid and list.
+- **Filter** by group (Internet and communication, Media and creation, Work and study, Games, Development, System and security), then by one of its categories — 40 in all, each with its number of apps; an app can sit in several (OBS: streaming and video editing). Also filter by state (installed, not installed, update available…), and switch between grid and list.
+- **Search** also finds apps by category: “torrent”, “VPN”, “editing”.
 - Click a card to open the **app page**: details, dependencies, versions, links.
 - The **Technical sheet** of the app page shows its source (winget ID, Store, publisher's site…), whether a silent install is possible, the installer type, the download host, the published SHA-256 hash, the licence and the date SyncSetup last verified the entry. What isn't known isn't shown.
 - Installed apps have a **Launch** button when SyncSetup finds a safe way to open them.

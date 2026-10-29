@@ -104,6 +104,13 @@ Windows no longer lists the app, but one of its files or winget still does — o
 Reopen SyncSetup: the **Migration interrupted** banner shows what is left; click **Resume**. Apps installed in the meantime count as done. See [[Backups and transfer|Backups-and-transfer]].
 </details>
 
+<details>
+<summary><b>A “Degraded operation” banner is shown</b></summary>
+<br />
+
+An essential part of SyncSetup (Windows and PowerShell, catalogue, winget…) isn't responding. Open **Settings › System › Component status**: the reason is shown, with **Check again**. The rest of SyncSetup keeps working; only the features that depend on that part are unavailable.
+</details>
+
 ## Still stuck?
 
 [Open an issue](https://github.com/khelyan2k/SyncSetup-releases/issues) with:
