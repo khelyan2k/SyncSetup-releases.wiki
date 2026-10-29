@@ -34,8 +34,9 @@ SyncSetup never hosts, modifies or repackages an installer.
 | GitHub | SyncSetup's own updates |
 | Icon services | App icons in the catalogue |
 | Your GitHub Gist or SyncSetup account | **Only if you turn on online backup** |
+| GitHub, with the connection you already set up | Only if you connected GitHub: check whether you starred the SyncSetup repository (**Account › Support SyncSetup**). No extra permission is asked; if your token doesn't allow it, a neutral link is shown instead |
 
-Nothing else — no analytics, no tracking.
+Nothing else — no analytics, no tracking. The **recommendation assistant** and the **Bluetooth battery** readout work entirely on your PC and send nothing.
 
 ## What backups never contain
 
@@ -52,6 +53,8 @@ Passwords, cookies, saved payment methods, sign-in tokens and sessions. Items th
 
 Each update is downloaded from GitHub and verified (**SHA-512**) before it's installed. You can roll back to any previous version.
 
+When you download the installer yourself, compare its **SHA256** hash with the one published with the release (`SHA256SUMS.txt`): see [Installing SyncSetup](https://github.com/khelyan2k/SyncSetup-releases/wiki/Installing-SyncSetup#verifying-the-download).
+
 ## Reporting a security issue
 
-Please contact **`.khelyan`** on Discord rather than opening a public issue.
+Please don't open a public issue: use GitHub's **private vulnerability reporting** (repository **Security** tab › **Report a vulnerability**), as explained in [SECURITY.md](https://github.com/khelyan2k/SyncSetup-releases/blob/main/SECURITY.md).

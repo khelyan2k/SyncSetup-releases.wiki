@@ -43,6 +43,14 @@ Par défaut dans `%APPDATA%\syncsetup\Sauvegardes`. Vous pouvez choisir un autre
 | 3 | | Ouvrez votre profil → **Installer les manquants** |
 | 4 | | **Sauvegardes › Mes sauvegardes** → **Restaurer** |
 
+### Retrouver ses logiciels
+
+Après l'import du fichier de l'ancien PC, **Retrouver les logiciels de l'ancien PC** compare sa liste à ce PC : déjà installé (même version ou autre — jamais rétrogradé), à installer, site officiel seulement, hors catalogue, impossible. Cochez ce que vous voulez, puis installez. L'avancement est enregistré à chaque étape : si le PC s'éteint, un bandeau **Migration interrompue** permet de **reprendre** (rien ne repart tout seul). Un **rapport final** liste ce qui a été installé, ce qui a échoué (avec la raison) et ce qui n'a pas été installé.
+
+### Venir d'un autre outil
+
+**Profils › Depuis winget ou UniGetUI** lit un fichier `winget export` (JSON) ou un bundle **UniGetUI** (`.ubundle` / JSON). Vous voyez les logiciels reconnus et ceux hors catalogue, puis **Créer un profil** et / ou **Installer la sélection**. Rien n'est installé sans votre confirmation. Les bundles YAML / XML ne sont pas lus.
+
 ## Sauvegarde en ligne (facultative)
 
 Désactivée par défaut. Dans **Compte**, vous pouvez activer :

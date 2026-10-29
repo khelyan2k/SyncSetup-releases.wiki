@@ -43,6 +43,14 @@ By default in `%APPDATA%\syncsetup\Sauvegardes`. You can choose another folder �
 | 3 | | Open your profile → **Install missing** |
 | 4 | | **Backups › My backups** → **Restore** |
 
+### Bringing your apps back
+
+After importing the old PC's file, **Bring back the old PC’s apps** compares its list with this PC: already installed (same or another version — never downgraded), to install, official site only, not in the catalogue, impossible. Tick what you want, then install. Progress is saved at every step: if the PC shuts down, a **Migration interrupted** banner lets you **resume** (nothing restarts on its own). A **final report** lists what was installed, what failed (with the reason) and what wasn't installed.
+
+### Coming from another tool
+
+**Profiles › From winget or UniGetUI** reads a `winget export` file (JSON) or a **UniGetUI** bundle (`.ubundle` / JSON). You see which apps are recognised and which aren't in the catalogue, then **Create a profile** and/or **Install the selection**. Nothing is installed without your confirmation. YAML / XML bundles aren't supported.
+
 ## Online backup (optional)
 
 Off by default. In **Account** you can turn on:

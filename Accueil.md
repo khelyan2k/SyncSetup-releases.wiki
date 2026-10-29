@@ -24,14 +24,16 @@ Guides, réponses et dépannage pour SyncSetup.</p>
 
 | Guide | Vous y apprendrez |
 |---|---|
-| 📦 **[Catalogue et installation](https://github.com/khelyan2k/SyncSetup-releases/wiki/Catalogue-et-installation)** | Trouver un logiciel, choisir une version ou l'édition Microsoft Store, installer des mods |
-| 🔄 **[Mises à jour](https://github.com/khelyan2k/SyncSetup-releases/wiki/Mises-à-jour)** | Tout mettre à jour, rappels, maintenance planifiée, versions ignorées |
-| 🖥️ **[Logiciels installés](https://github.com/khelyan2k/SyncSetup-releases/wiki/Logiciels-installés)** | Réparer, désinstaller, « Autres programmes », « Fermer et réessayer » |
-| 🧰 **[Paquets et profils](https://github.com/khelyan2k/SyncSetup-releases/wiki/Paquets-et-profils)** | winget, Scoop, Chocolatey, pip, npm… et listes de logiciels pour un nouveau PC |
-| 💾 **[Sauvegardes et transfert](https://github.com/khelyan2k/SyncSetup-releases/wiki/Sauvegardes-et-transfert)** | Sauvegarder navigateurs, applications et jeux, les restaurer, passer à un nouveau PC |
-| ⚡ **[[Optimisation]]** | « Optimiser maintenant », démarrage, matériel et pilotes |
-| 🎨 **[Paramètres et personnalisation](https://github.com/khelyan2k/SyncSetup-releases/wiki/Paramètres-et-personnalisation)** | Thèmes, langue, notifications, mode administrateur, raccourcis clavier |
-| 🔒 **[Confidentialité et sécurité](https://github.com/khelyan2k/SyncSetup-releases/wiki/Confidentialité-et-sécurité)** | Où sont vos données, à quoi SyncSetup se connecte, ce qu'il ne copie jamais |
+| 📦 **[[Catalogue et installation|Catalogue-et-installation]]** | Trouver un logiciel, choisir une version ou l'édition Microsoft Store, installer des mods |
+| 🔄 **[[Mises à jour|Mises-à-jour]]** | Tout mettre à jour, rappels, maintenance planifiée, reports, retour arrière |
+| 🖥️ **[[Logiciels installés|Logiciels-installés]]** | Lancer, réparer, désinstaller (un ou plusieurs), « Autres programmes », « Fermer et réessayer » |
+| 🧰 **[[Paquets et profils|Paquets-et-profils]]** | winget, Scoop, Chocolatey, pip, npm… et listes de logiciels pour un nouveau PC |
+| 💾 **[[Sauvegardes et transfert|Sauvegardes-et-transfert]]** | Sauvegarder navigateurs, applications et jeux, les restaurer, passer à un nouveau PC, importer depuis winget ou UniGetUI |
+| ⚡ **[[Optimisation]]** | « Optimiser maintenant », démarrage, matériel, pilotes et batterie Bluetooth |
+| 🎨 **[[Paramètres et personnalisation|Paramètres-et-personnalisation]]** | Thèmes, langue, notifications, mode administrateur, raccourcis clavier |
+| 💬 **[[Assistant de recommandation|Assistant-de-recommandation]]** | Décrivez ce que vous voulez faire, obtenez des logiciels adaptés à votre PC — 100 % hors connexion |
+| ⌨️ **[[Ligne de commande|Ligne-de-commande]]** | `syncsetup.cmd` pour les utilisateurs avancés et les scripts |
+| 🔒 **[[Confidentialité et sécurité|Confidentialité-et-sécurité]]** | Où sont vos données, à quoi SyncSetup se connecte, ce qu'il ne copie jamais |
 
 ---
 
@@ -39,7 +41,7 @@ Guides, réponses et dépannage pour SyncSetup.</p>
 
 SyncSetup est une application gratuite pour Windows 10 / 11 qui :
 
-- **installe** 314 logiciels choisis depuis leur **source officielle** (winget ou le Microsoft Store), plus n'importe quel paquet de 11 gestionnaires ;
+- **installe** 478 logiciels choisis depuis leur **source officielle** (winget ou le Microsoft Store), plus n'importe quel paquet de 11 gestionnaires ;
 - **met à jour** tout depuis une seule liste — et vérifie que chaque mise à jour a vraiment fonctionné ;
 - **sauvegarde** les réglages de 76 navigateurs, applications et jeux, **sans** mots de passe ni cookies ;
 - **transfère** toute votre configuration vers un nouveau PC grâce aux profils et à un fichier d'export unique ;

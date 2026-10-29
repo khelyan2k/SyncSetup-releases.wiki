@@ -2,6 +2,24 @@
 
 Commencez par la page **Journal** (`Ctrl` + `J`) : chaque opération y est enregistrée avec ses détails. Les fichiers de journal sont dans `%APPDATA%\syncsetup\logs`.
 
+## Comprendre ce qui s'est passé
+
+**Journal › Historique** garde chaque opération (500 au plus, pendant un an) : date, logiciel, opération (automatique ou non), version avant / après, source, résultat, code de sortie, durée, et une **explication** : ce qui s'est passé, la cause probable, **ce qui a été conservé** sur votre PC (« la version X reste installée », « rien n'a été installé »), quoi faire, et si réessayer a du sens. Actions : **Réessayer**, **Revenir à la version X**, ouvrir la fiche, **Journal technique**. Les jetons et mots de passe qui pourraient apparaître dans la sortie d'un installateur sont masqués.
+
+## Codes d'erreur fréquents
+
+| Code | Signification | Que faire |
+|---|---|---|
+| `0x8A15002D` | L'installateur n'a pas passé le contrôle de sécurité de winget — souvent un antivirus ou une règle du PC, parfois un éditeur qui a changé son fichier | Vérifiez votre antivirus, réessayez plus tard |
+| `0x8A150014` | Aucun paquet installé ne correspond | Le logiciel n'est déjà plus là : SyncSetup le vérifie et l'indique désinstallé |
+| `0x8A15008E` | La mise à jour utilise une autre technologie d'installation | SyncSetup passe par l'outil de l'éditeur ou propose **Migrer vers la nouvelle version** (voir [[Mises à jour|Mises-à-jour]]) |
+| `0x8A150056` | L'installateur refuse les droits administrateur | SyncSetup le relance avec vos droits normaux |
+| `1603` | Windows Installer : échec général | Fermez le logiciel, redémarrez si une mise à jour l'attend, réessayez |
+| `1618` | Une autre installation est déjà en cours | SyncSetup attend et réessaie tout seul |
+| `3010` / `1641` | Réussi, redémarrage nécessaire | Redémarrez quand cela vous arrange (SyncSetup peut le programmer) |
+
+L'[[Assistant de recommandation|Assistant-de-recommandation]] explique aussi un code d'erreur collé dans sa zone de saisie.
+
 <details>
 <summary><b>« Windows a protégé votre ordinateur » au lancement de l'installateur</b></summary>
 <br />
@@ -69,7 +87,21 @@ SyncSetup affiche un bandeau et peut programmer le redémarrage pour plus tard. 
 <summary><b>SyncSetup lui-même se comporte bizarrement</b></summary>
 <br />
 
-**Paramètres › Système › Réparer SyncSetup** vérifie et corrige ses données, paramètres, fichiers, caches et winget. En dernier recours, **Réinitialiser SyncSetup** (une sauvegarde est faite avant).
+**Paramètres › Système › Réparer SyncSetup** vérifie et corrige ses données, paramètres, fichiers, caches et winget. En dernier recours, **Réinitialiser SyncSetup** (une sauvegarde est faite avant). Si des fichiers de l'application sont abîmés, relancez l'installateur et choisissez **Réparer** (voir [[Installer SyncSetup|Installer-SyncSetup]]).
+</details>
+
+<details>
+<summary><b>Une désinstallation affiche « Non confirmé »</b></summary>
+<br />
+
+Windows ne liste plus le logiciel, mais un de ses fichiers ou winget le voit encore — souvent parce que le désinstalleur finit son travail. Cliquez sur **Revérifier** un peu plus tard. Voir [[Logiciels installés|Logiciels-installés]].
+</details>
+
+<details>
+<summary><b>Une migration s'est arrêtée en route</b></summary>
+<br />
+
+Rouvrez SyncSetup : le bandeau **Migration interrompue** indique ce qui reste ; cliquez sur **Reprendre**. Les logiciels installés entre-temps comptent comme faits. Voir [[Sauvegardes et transfert|Sauvegardes-et-transfert]].
 </details>
 
 ## Toujours bloqué ?

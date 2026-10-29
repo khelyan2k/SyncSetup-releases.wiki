@@ -4,11 +4,17 @@
 
 ## The catalogue
 
-**314 hand-picked apps**, each with a description, rating, publisher and official links, sorted into categories: browsers, games, communication, development, audio, video editing, multimedia, graphics, AI, security, drivers, utilities, productivity, cloud storage, networking & remote access, 3D printing, runtimes and mods.
+**478 hand-picked apps**, each with a description, rating, publisher and official links, sorted into categories: browsers, games, communication, development, audio, video editing, multimedia, graphics, AI, security, drivers, utilities, productivity, cloud storage, networking & remote access, 3D printing, runtimes and mods.
 
 - **Search** with `Ctrl` + `F` (accents don't matter).
 - **Filter** by category or state (installed, not installed, update available…), and switch between grid and list.
 - Click a card to open the **app page**: details, dependencies, versions, links.
+- The **Technical sheet** of the app page shows its source (winget ID, Store, publisher's site…), whether a silent install is possible, the installer type, the download host, the published SHA-256 hash, the licence and the date SyncSetup last verified the entry. What isn't known isn't shown.
+- Installed apps have a **Launch** button when SyncSetup finds a safe way to open them.
+
+## Alternatives
+
+The **Alternatives** filter lists free or open-source equivalents of paid apps (GIMP for Photoshop, LibreOffice for Microsoft Office…), with sub-filters (free, open source, lightweight…). Their card shows **“Replaces …”**, and the paid app's page lists its alternatives with the price found and its source. Prices change: check the publisher's site before buying anything.
 
 ## Where apps come from
 

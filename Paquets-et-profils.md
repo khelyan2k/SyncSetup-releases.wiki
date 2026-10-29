@@ -28,6 +28,7 @@ Un **profil** est une liste de logiciels à installer ensemble — « PC de jeu 
 - Créez-le avec l'**assistant** : partez d'un modèle ou choisissez les logiciels visuellement, avec un pictogramme et une couleur.
 - **Installez les manquants** d'un profil en un clic — idéal sur un nouveau PC.
 - **Mettez à jour** tous les logiciels d'un profil, **dupliquez-le**, **exportez-le** en fichier `.syncsetup` pour le partager ou le garder.
+- **Depuis winget ou UniGetUI** : transformez un fichier `winget export` ou un bundle UniGetUI en profil (voir [[Sauvegardes et transfert|Sauvegardes-et-transfert]]).
 - Facultatif : synchronisez vos profils avec votre compte SyncSetup ou un Gist GitHub (voir [[Sauvegardes et transfert|Sauvegardes-et-transfert]]).
 
 ---

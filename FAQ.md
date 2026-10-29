@@ -4,7 +4,7 @@
 <summary><b>Is SyncSetup free?</b></summary>
 <br />
 
-Yes, completely — no ads, no premium version, no account required.
+Yes, completely — no ads, no premium version, no account required. If you’d like to support it: a ⭐ on [GitHub](https://github.com/khelyan2k/SyncSetup-releases) or [☕ Ko-fi](https://ko-fi.com/syncsetup).
 </details>
 
 <details>
@@ -82,4 +82,37 @@ In `%APPDATA%\syncsetup` (backups in `%APPDATA%\syncsetup\Sauvegardes`, or the f
 <br />
 
 Versions before 2.8.0 were beta releases that were never published on GitHub.
+</details>
+
+<details>
+<summary><b>Does every feature work for every app?</b></summary>
+<br />
+
+**Install, update and uninstall** work for the whole catalogue. Other features depend on the app:
+
+| Feature | Available when… |
+|---|---|
+| Choosing a version, going back to the previous one | winget still provides that version |
+| Repair | the app's installer offers it |
+| Silent install / uninstall | the installer allows it (otherwise its window opens; the app page says so) |
+| **Launch** button | SyncSetup finds a safe entry point (never an installer or uninstaller) |
+| Microsoft Store edition | the publisher also publishes it in the Store (23 apps) |
+| Mods | Spotify (Spicetify) and Discord (Vencord, Equicord, BetterDiscord) |
+| Battery level | the Bluetooth device reports it to Windows |
+
+Each app's **Technical sheet** shows what's possible.
+</details>
+
+<details>
+<summary><b>Does the assistant use online AI?</b></summary>
+<br />
+
+No. The [[Recommendation assistant|Recommendation-assistant]] is rule-based and runs entirely on your PC, offline. Nothing is sent.
+</details>
+
+<details>
+<summary><b>How can I check that my download wasn't altered?</b></summary>
+<br />
+
+Compare its SHA256 hash with the one in the release's `SHA256SUMS.txt`: see [Installing SyncSetup](https://github.com/khelyan2k/SyncSetup-releases/wiki/Installing-SyncSetup#verifying-the-download).
 </details>

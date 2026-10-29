@@ -29,6 +29,10 @@ See what's running and how much memory it uses, and close what you choose.
 
 The **Hardware** page shows your components (processor, graphics card, memory, disks…), your **drivers**, and any **problems Windows reports** about a device.
 
+- USB and Bluetooth devices are shown **by their real name** (the one the device reports, e.g. “ROCCAT Kain 120” rather than “USB Input Device”), one line per physical device. Where the name comes from is shown (device, Windows, or generic when nothing better is known). Hubs, controllers and Windows' internal Bluetooth nodes are hidden.
+- **Bluetooth battery**: for devices that report their battery to Windows (many headsets, speakers, mice), the level, connection and time of reading. Many devices (some controllers, mice) don't report it: SyncSetup then says **Battery unavailable** — it never guesses. A device that's off shows its **last known value** with its date. Readings happen while the page is open (every minute); in the background only every 10 minutes and only if alerts are on and a device has ever reported a level.
+- **Low battery alerts**: a notification when a device drops below a threshold (20 % and 10 % by default, change them in **Settings › Notifications**), once per threshold until the device is recharged.
+
 ---
 
 Next: **[[Settings and personalization|Settings-and-personalization]] →**

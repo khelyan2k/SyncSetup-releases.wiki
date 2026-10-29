@@ -4,11 +4,17 @@
 
 ## Le catalogue
 
-**314 logiciels choisis**, chacun avec une description, une note, son éditeur et ses liens officiels, classés par catégorie : navigateurs, jeux, communication, développement, audio, montage vidéo, multimédia, graphisme, IA, sécurité, pilotes, utilitaires, productivité, stockage en ligne, réseau et accès distant, impression 3D, composants et runtimes, mods.
+**478 logiciels choisis**, chacun avec une description, une note, son éditeur et ses liens officiels, classés par catégorie : navigateurs, jeux, communication, développement, audio, montage vidéo, multimédia, graphisme, IA, sécurité, pilotes, utilitaires, productivité, stockage en ligne, réseau et accès distant, impression 3D, composants et runtimes, mods.
 
 - **Recherchez** avec `Ctrl` + `F` (les accents ne comptent pas).
 - **Filtrez** par catégorie ou par état (installé, non installé, mise à jour disponible…), en grille ou en liste.
 - Cliquez sur une carte pour ouvrir la **fiche du logiciel** : détails, dépendances, versions, liens.
+- La **Fiche technique** indique la source (identifiant winget, Store, site de l'éditeur…), si l'installation silencieuse est possible, le type d'installateur, l'hôte de téléchargement, l'empreinte SHA-256 publiée, la licence et la date de la dernière vérification de la fiche. Ce qui est inconnu n'est pas affiché.
+- Les logiciels installés ont un bouton **Lancer** quand SyncSetup trouve un moyen sûr de les ouvrir.
+
+## Alternatives
+
+Le filtre **Alternatives** liste des équivalents gratuits ou libres de logiciels payants (GIMP pour Photoshop, LibreOffice pour Microsoft Office…), avec des sous-filtres (gratuit, libre, léger…). Leur carte indique **« Remplace … »**, et la fiche du logiciel payant liste ses alternatives avec le prix relevé et sa source. Les prix changent : vérifiez sur le site de l'éditeur avant tout achat.
 
 ## D'où viennent les logiciels
 

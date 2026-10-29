@@ -14,6 +14,8 @@ Au premier lancement, SyncSetup vous demande comment il doit s'afficher :
 
 Vous pouvez le changer à tout moment dans **Paramètres › Mise en page et animations**.
 
+SyncSetup propose ensuite un court **tutoriel** (13 étapes sur les vraies pages, rien ne s'installe pendant la visite). Il est facultatif : choisissez **Non merci** si vous préférez, vous pourrez le lancer depuis **Paramètres › Démarrage et raccourcis** ou **À propos › Tutoriel**.
+
 ## 2. Laissez SyncSetup analyser votre PC
 
 Au démarrage, SyncSetup détecte ce qui est déjà installé : logiciels du registre Windows, applications du Microsoft Store, logiciels portables, et jeux installés par Steam, Epic, Riot… Appuyez sur **F5** (ou **Analyser le PC** sur le tableau de bord) pour relancer l'analyse à tout moment.
@@ -24,7 +26,7 @@ La barre latérale a quatre groupes :
 
 | Groupe | Pages |
 |---|---|
-| **Logiciels** | Tableau de bord · Catalogue · Installés · Mises à jour · Paquets · Profils |
+| **Logiciels** | Tableau de bord · Catalogue · Installés · Mises à jour · Paquets · Profils · Assistant |
 | **Ce PC** | Matériel · Optimisation · Sauvegardes |
 | **SyncSetup** | Compte · Nouveautés · Journal · Paramètres |
 | **Du même créateur** | Logiciels de khelyan — les autres logiciels gratuits de l'auteur de SyncSetup |
@@ -37,6 +39,7 @@ La barre latérale a quatre groupes :
 - 🔄 **Tout mettre à jour** : Mises à jour → **Tout mettre à jour**. ([[En savoir plus|Mises-à-jour]])
 - 💾 **Faire une première sauvegarde** : Sauvegardes → **Nouvelle sauvegarde** → *Recommandée* → **Sauvegarder la sélection**. ([[En savoir plus|Sauvegardes-et-transfert]])
 - ⚡ **Faire le ménage** : Optimisation → **Optimiser maintenant**. ([[En savoir plus|Optimisation]])
+- 💬 **Demander conseil** : Assistant → « Je veux faire du montage vidéo ». ([[En savoir plus|Assistant-de-recommandation]])
 
 ## 5. Facultatif : le mode administrateur
 

@@ -34,8 +34,9 @@ SyncSetup n'héberge, ne modifie ni ne reconditionne jamais un installateur.
 | GitHub | Mises à jour de SyncSetup lui-même |
 | Services d'icônes | Icônes des logiciels du catalogue |
 | Votre Gist GitHub ou votre compte SyncSetup | **Seulement si vous activez la sauvegarde en ligne** |
+| GitHub, avec la connexion déjà configurée | Seulement si vous avez connecté GitHub : savoir si vous avez mis une étoile au dépôt de SyncSetup (**Compte › Soutenir SyncSetup**). Aucune permission supplémentaire n'est demandée ; si votre jeton ne le permet pas, un simple lien est affiché |
 
-Rien d'autre — pas de statistiques, pas de pistage.
+Rien d'autre — pas de statistiques, pas de pistage. L'**assistant de recommandation** et la lecture de la **batterie Bluetooth** fonctionnent entièrement sur votre PC et n'envoient rien.
 
 ## Ce que les sauvegardes ne contiennent jamais
 
@@ -52,6 +53,8 @@ Mots de passe, cookies, moyens de paiement enregistrés, jetons et sessions de c
 
 Chaque mise à jour est téléchargée depuis GitHub et vérifiée (**SHA-512**) avant d'être installée. Vous pouvez revenir à n'importe quelle version précédente.
 
+Quand vous téléchargez l'installateur vous-même, comparez son empreinte **SHA256** avec celle publiée avec la version (`SHA256SUMS.txt`) : voir [Installer SyncSetup](https://github.com/khelyan2k/SyncSetup-releases/wiki/Installer-SyncSetup#vérifier-le-téléchargement).
+
 ## Signaler un problème de sécurité
 
-Contactez **`.khelyan`** sur Discord plutôt que d'ouvrir un ticket public.
+N'ouvrez pas de ticket public : utilisez le **signalement privé de vulnérabilités** de GitHub (onglet **Security** du dépôt › **Report a vulnerability**), comme expliqué dans [SECURITY.md](https://github.com/khelyan2k/SyncSetup-releases/blob/main/SECURITY.md).

@@ -14,6 +14,8 @@ On first launch SyncSetup asks how it should look and feel:
 
 You can change it at any time in **Settings › Layout and animations**.
 
+Next, SyncSetup offers a short **tutorial** (13 steps on the real pages, nothing is installed while it runs). It's optional: pick **No thanks** if you prefer, you can start it from **Settings › Startup and shortcuts** or **About › Tutorial**.
+
 ## 2. Let SyncSetup scan your PC
 
 At startup SyncSetup detects what's already installed: apps from the Windows registry, Microsoft Store apps, portable apps, and games installed by Steam, Epic, Riot… Press **F5** (or **Scan the PC** on the dashboard) to scan again at any time.
@@ -24,7 +26,7 @@ The sidebar has four groups:
 
 | Group | Pages |
 |---|---|
-| **Software** | Dashboard · Catalogue · Installed · Updates · Packages · Profiles |
+| **Software** | Dashboard · Catalogue · Installed · Updates · Packages · Profiles · Assistant |
 | **This PC** | Hardware · Optimization · Backups |
 | **SyncSetup** | Account · What's new · Log · Settings |
 | **From the same creator** | Software by khelyan — other free apps by SyncSetup's author |
@@ -37,6 +39,7 @@ The sidebar has four groups:
 - 🔄 **Update everything**: Updates → **Update all**. ([[More|Updates]])
 - 💾 **Make a first backup**: Backups → **New backup** → *Recommended* → **Back up the selection**. ([[More|Backups-and-transfer]])
 - ⚡ **Clean up**: Optimization → **Optimize now**. ([[More|Optimization]])
+- 💬 **Ask for advice**: Assistant → “I want to edit videos”. ([[More|Recommendation-assistant]])
 
 ## 5. Optional: administrator mode
 

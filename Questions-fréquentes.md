@@ -4,7 +4,7 @@
 <summary><b>SyncSetup est-il gratuit ?</b></summary>
 <br />
 
-Oui, entièrement — sans publicité, sans version payante, sans compte obligatoire.
+Oui, entièrement — sans publicité, sans version payante, sans compte obligatoire. Pour le soutenir : une ⭐ sur [GitHub](https://github.com/khelyan2k/SyncSetup-releases) ou [☕ Ko-fi](https://ko-fi.com/syncsetup).
 </details>
 
 <details>
@@ -82,4 +82,37 @@ Dans `%APPDATA%\syncsetup` (sauvegardes dans `%APPDATA%\syncsetup\Sauvegardes`, 
 <br />
 
 Les versions avant 2.8.0 étaient des versions bêta, jamais publiées sur GitHub.
+</details>
+
+<details>
+<summary><b>Toutes les fonctions marchent-elles pour tous les logiciels ?</b></summary>
+<br />
+
+**Installer, mettre à jour et désinstaller** : oui, pour tout le catalogue. D'autres fonctions dépendent du logiciel :
+
+| Fonction | Disponible quand… |
+|---|---|
+| Choisir une version, revenir à la précédente | winget publie encore cette version |
+| Réparation | l'installateur du logiciel la propose |
+| Installation / désinstallation silencieuse | l'installateur le permet (sinon sa fenêtre s'ouvre ; la fiche l'indique) |
+| Bouton **Lancer** | SyncSetup trouve un point d'entrée sûr (jamais un installateur ni un désinstalleur) |
+| Édition Microsoft Store | l'éditeur la publie aussi dans le Store (23 logiciels) |
+| Mods | Spotify (Spicetify) et Discord (Vencord, Equicord, BetterDiscord) |
+| Niveau de batterie | l'appareil Bluetooth le transmet à Windows |
+
+La **Fiche technique** de chaque logiciel indique ce qui est possible.
+</details>
+
+<details>
+<summary><b>L'assistant utilise-t-il une IA en ligne ?</b></summary>
+<br />
+
+Non. L'[[Assistant de recommandation|Assistant-de-recommandation]] fonctionne à base de règles, entièrement sur votre PC, hors connexion. Rien n'est envoyé.
+</details>
+
+<details>
+<summary><b>Comment vérifier que mon téléchargement n'a pas été modifié ?</b></summary>
+<br />
+
+Comparez son empreinte SHA256 avec celle du fichier `SHA256SUMS.txt` de la version : voir [Installer SyncSetup](https://github.com/khelyan2k/SyncSetup-releases/wiki/Installer-SyncSetup#vérifier-le-téléchargement).
 </details>

@@ -15,6 +15,8 @@
 * [[Installed apps|Installed-apps]]
 * [[Packages and profiles|Packages-and-profiles]]
 * [[Settings and personalization|Settings-and-personalization]]
+* [[Recommendation assistant|Recommendation-assistant]]
+* [[Command line|Command-line]]
 
 ### Your PC and help
 * [[Backups and transfer|Backups-and-transfer]]
@@ -38,6 +40,8 @@
 * [[Logiciels installés|Logiciels-installés]]
 * [[Paquets et profils|Paquets-et-profils]]
 * [[Paramètres et personnalisation|Paramètres-et-personnalisation]]
+* [[Assistant de recommandation|Assistant-de-recommandation]]
+* [[Ligne de commande|Ligne-de-commande]]
 
 ### Votre PC et aide
 * [[Sauvegardes et transfert|Sauvegardes-et-transfert]]

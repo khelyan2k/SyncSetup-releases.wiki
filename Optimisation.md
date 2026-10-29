@@ -29,6 +29,10 @@ Voyez ce qui tourne et la mémoire utilisée, et fermez ce que vous choisissez.
 
 La page **Matériel** affiche vos composants (processeur, carte graphique, mémoire, disques…), vos **pilotes**, et les **problèmes signalés par Windows** sur un périphérique.
 
+- Les périphériques USB et Bluetooth sont affichés **par leur vrai nom** (celui que donne l'appareil, par exemple « ROCCAT Kain 120 » plutôt que « Périphérique d'entrée USB »), une ligne par appareil physique. L'origine du nom est indiquée (appareil, Windows, ou générique quand rien de mieux n'est connu). Concentrateurs, contrôleurs et nœuds Bluetooth internes de Windows sont masqués.
+- **Batterie Bluetooth** : pour les appareils qui transmettent leur batterie à Windows (beaucoup de casques, enceintes, souris), le niveau, la connexion et l'heure de lecture. Beaucoup d'appareils (certaines manettes, souris) ne la transmettent pas : SyncSetup affiche alors **Batterie indisponible** — il ne devine jamais. Un appareil éteint affiche sa **dernière valeur connue** avec sa date. Lecture pendant que la page est ouverte (chaque minute) ; en arrière-plan seulement toutes les 10 minutes, et seulement si les alertes sont actives et qu'un appareil a déjà transmis un niveau.
+- **Alerte de batterie faible** : une notification quand un appareil passe sous un seuil (20 % et 10 % par défaut, modifiables dans **Paramètres › Notifications**), une fois par seuil jusqu'à la recharge.
+
 ---
 
 Suite : **[[Paramètres et personnalisation|Paramètres-et-personnalisation]] →**

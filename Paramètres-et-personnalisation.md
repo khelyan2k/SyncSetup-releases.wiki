@@ -18,9 +18,11 @@ Ouvrez les **Paramètres** avec `Ctrl` + `,`.
 
 Un centre de notifications dans l'application, plus les notifications Windows. Choisissez **quels types** vous voulez, des **heures calmes**, et le **rappel des mises à jour en attente** (au démarrage, toutes les 2, 4 ou 8 heures, ou jamais).
 
+**Batterie faible (Bluetooth)** : seuils d'alerte pour les appareils qui transmettent leur batterie à Windows (20 % et 10 % par défaut, jusqu'à quatre seuils entre 1 et 95 %). Voir [Optimisation › Matériel](https://github.com/khelyan2k/SyncSetup-releases/wiki/Optimisation#matériel).
+
 ## Mises à jour et versions
 
-- **Installation des logiciels** : site officiel ou Microsoft Store par défaut.
+- **Installation des logiciels** : site officiel ou Microsoft Store par défaut ; installations, mises à jour et désinstallations **silencieuses** (par défaut) ou **avec la fenêtre de l'installateur** pour choisir vous-même ses options. La maintenance automatique reste toujours silencieuse.
 - **Mises à jour de SyncSetup** : installées automatiquement, seulement proposées, ou désactivées.
 - **Historique des versions** : installez n'importe quelle version précédente de SyncSetup — vos données sont sauvegardées avant.
 
@@ -36,6 +38,10 @@ Sauvegarde en ligne facultative : compte SyncSetup et/ou Gist GitHub secret. Voi
 
 Exportez ou importez **les paramètres seuls**, **tout**, ou une sélection — avec un aperçu avant d'appliquer quoi que ce soit. **Exporter toutes les données de SyncSetup** crée un seul `.zip` avec toute votre configuration et vos sauvegardes de logiciels.
 
+## Démarrage et raccourcis
+
+Lancer SyncSetup avec Windows, le garder dans la zone de notification quand vous fermez la fenêtre, raccourcis Bureau et menu Démarrer (les choix faits dans l'installateur, modifiables ici), et le **tutoriel** (le relancer ou le reprendre là où vous l'avez laissé).
+
 ## Droits administrateur
 
 Par défaut, SyncSetup tourne avec vos droits normaux et Windows demande l'autorisation quand un installateur en a besoin. Activez le mode administrateur pour confirmer **une seule fois** (SyncSetup démarre ensuite via une tâche planifiée Windows) et éviter les demandes répétées. Il ne contourne jamais l'invite de sécurité de Windows : c'est vous qui l'approuvez.
@@ -46,6 +52,7 @@ Informations de version, diagnostic, et **Entretien de SyncSetup** :
 
 - **Réparer SyncSetup** — vérifie et corrige ses données, paramètres, fichiers, caches, winget et l'intégration à Windows.
 - **Réinitialiser SyncSetup** — revenir aux réglages par défaut, ou effacer toutes les données (une sauvegarde est faite avant).
+- **Assistant de recommandation** — garder ou non l'historique de vos questions (sur ce PC seulement), et l'effacer. Voir [[Assistant de recommandation|Assistant-de-recommandation]].
 
 ## Raccourcis clavier
 
