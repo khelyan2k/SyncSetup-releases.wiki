@@ -32,7 +32,7 @@ Automatic update checks and installs, on an interval or a schedule. See [[Update
 
 ## Account
 
-Optional online backup: SyncSetup account and/or secret GitHub Gist. See [[Backups and transfer|Backups-and-transfer]].
+Optional online backup to a secret GitHub Gist. See [[Backups and transfer|Backups-and-transfer]].
 
 ## Import / export
 

@@ -29,7 +29,7 @@ A **profile** is a list of apps you want together — “Gaming PC”, “Work l
 - **Install missing** apps of a profile in one click — perfect for a new PC.
 - **Update** all apps of a profile, **duplicate** it, **export** it as a `.syncsetup` file to share it or keep it.
 - **From winget or UniGetUI**: turn a `winget export` file or a UniGetUI bundle into a profile (see [[Backups and transfer|Backups-and-transfer]]).
-- Optional: sync your profiles through your SyncSetup account or GitHub Gist (see [[Backups and transfer|Backups-and-transfer]]).
+- Optional: back up your profiles to a secret GitHub Gist (see [[Backups and transfer|Backups-and-transfer]]).
 
 ---
 

@@ -32,7 +32,7 @@ Vérification et installation automatiques des mises à jour, à intervalle ou s
 
 ## Compte
 
-Sauvegarde en ligne facultative : compte SyncSetup et/ou Gist GitHub secret. Voir [[Sauvegardes et transfert|Sauvegardes-et-transfert]].
+Sauvegarde en ligne facultative dans un Gist GitHub secret. Voir [[Sauvegardes et transfert|Sauvegardes-et-transfert]].
 
 ## Import / export
 

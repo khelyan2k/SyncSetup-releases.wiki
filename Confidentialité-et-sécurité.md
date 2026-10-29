@@ -33,7 +33,7 @@ SyncSetup n'héberge, ne modifie ni ne reconditionne jamais un installateur.
 | Sources winget, Microsoft Store et registres de paquets que vous utilisez | Installer et mettre à jour les logiciels |
 | GitHub | Mises à jour de SyncSetup lui-même |
 | Services d'icônes | Icônes des logiciels du catalogue |
-| Votre Gist GitHub ou votre compte SyncSetup | **Seulement si vous activez la sauvegarde en ligne** |
+| Votre Gist GitHub | **Seulement si vous activez la sauvegarde en ligne** |
 | GitHub, avec la connexion déjà configurée | Seulement si vous avez connecté GitHub : savoir si vous avez mis une étoile au dépôt de SyncSetup (**Compte › Soutenir SyncSetup**). Aucune permission supplémentaire n'est demandée ; si votre jeton ne le permet pas, un simple lien est affiché |
 
 Rien d'autre — pas de statistiques, pas de pistage. L'**assistant de recommandation** et la lecture de la **batterie Bluetooth** fonctionnent entièrement sur votre PC et n'envoient rien.

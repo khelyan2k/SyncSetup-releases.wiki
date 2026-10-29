@@ -33,7 +33,7 @@ SyncSetup never hosts, modifies or repackages an installer.
 | winget sources, Microsoft Store and the package registries you use | Install and update apps |
 | GitHub | SyncSetup's own updates |
 | Icon services | App icons in the catalogue |
-| Your GitHub Gist or SyncSetup account | **Only if you turn on online backup** |
+| Your GitHub Gist | **Only if you turn on online backup** |
 | GitHub, with the connection you already set up | Only if you connected GitHub: check whether you starred the SyncSetup repository (**Account › Support SyncSetup**). No extra permission is asked; if your token doesn't allow it, a neutral link is shown instead |
 
 Nothing else — no analytics, no tracking. The **recommendation assistant** and the **Bluetooth battery** readout work entirely on your PC and send nothing.

@@ -53,10 +53,7 @@ After importing the old PC's file, **Bring back the old PC’s apps** compares i
 
 ## Online backup (optional)
 
-Off by default. In **Account** you can turn on:
-
-- a **secret GitHub Gist** — your apps, packages and, if you want, profiles and settings (one file per PC). Sign in through your browser, with a code, or with a token limited to the *gist* permission;
-- your **SyncSetup account**, to sync profiles between PCs.
+Off by default. In **Account** you can turn on a **secret GitHub Gist**: your apps, packages and, if you want, profiles and settings (one file per PC). Sign in through your browser, with a code, or with a token limited to the *gist* permission.
 
 ---
 

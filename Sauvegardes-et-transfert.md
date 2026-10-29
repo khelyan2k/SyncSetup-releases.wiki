@@ -53,10 +53,7 @@ Après l'import du fichier de l'ancien PC, **Retrouver les logiciels de l'ancien
 
 ## Sauvegarde en ligne (facultative)
 
-Désactivée par défaut. Dans **Compte**, vous pouvez activer :
-
-- un **Gist GitHub secret** — vos logiciels, paquets et, si vous voulez, profils et paramètres (un fichier par PC). Connexion par le navigateur, par code, ou par un jeton limité au droit *gist* ;
-- votre **compte SyncSetup**, pour synchroniser les profils entre vos PC.
+Désactivée par défaut. Dans **Compte**, vous pouvez activer un **Gist GitHub secret** : vos logiciels, paquets et, si vous voulez, profils et paramètres (un fichier par PC). Connexion par le navigateur, par code, ou par un jeton limité au droit *gist*.
 
 ---
 
