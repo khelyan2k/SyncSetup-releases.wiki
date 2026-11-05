@@ -28,7 +28,7 @@ The sidebar has four groups:
 |---|---|
 | **Software** | Dashboard · Catalogue · Installed · Updates · Packages · Profiles · Assistant |
 | **This PC** | Hardware · Optimization · Backups |
-| **SyncSetup** | My profile · What's new · Log · Settings |
+| **SyncSetup** | Account · What's new · Log · Settings |
 | **From the same creator** | Software by khelyan — other free apps by SyncSetup's author |
 
 `Ctrl` + `1` … `9` opens the first nine pages, `Ctrl` + `F` searches the current page, `F1` lists every shortcut.

@@ -35,7 +35,7 @@ SyncSetup n'héberge, ne modifie ni ne reconditionne jamais un installateur.
 | Services d'icônes | Seulement pour un logo absent du pack intégré et du PC |
 | Fournisseur de modèle de langue | **Seulement si vous l'activez** (Paramètres › Assistant) |
 | Votre Gist GitHub | **Seulement si vous activez la sauvegarde en ligne** |
-| GitHub, avec la connexion déjà configurée | Seulement si vous avez connecté GitHub : savoir si vous avez mis une étoile au dépôt de SyncSetup (**Mon profil › Soutenir SyncSetup**). Aucune permission supplémentaire n'est demandée ; si votre jeton ne le permet pas, un simple lien est affiché |
+| GitHub, avec la connexion déjà configurée | Seulement si vous avez connecté GitHub : savoir si vous avez mis une étoile au dépôt de SyncSetup (**Compte › Soutenir SyncSetup**). Aucune permission supplémentaire n'est demandée ; si votre jeton ne le permet pas, un simple lien est affiché |
 
 Rien d'autre — pas de statistiques, pas de pistage. L'**assistant de recommandation** (sans modèle de langue) et la lecture de la **batterie Bluetooth** fonctionnent entièrement sur votre PC et n'envoient rien.
 

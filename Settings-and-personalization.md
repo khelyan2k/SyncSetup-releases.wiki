@@ -24,7 +24,7 @@ Open **Settings** with `Ctrl` + `,`. The search at the top of the list finds a s
 
 - **Startup and background**: start SyncSetup with Windows, keep it in the notification area, Desktop and Start menu shortcuts, and the **tutorial**.
 - **Performance**: **performance profile** (Performance · Normal · Visual / Comfort), operations at the same time (1 to 4), direct download, maximum verification wait, glass effects.
-- **Devices**: battery reading for PlayStation controllers over Bluetooth, low battery alerts (up to four thresholds), battery bubbles. See [[Optimization]].
+- **Devices**: battery reading for PlayStation controllers over Bluetooth, low battery alerts (up to four thresholds), a notification when a device connects, battery bubbles and icons. See [[Optimization]].
 - **Assistant**: bubble, question history and the optional language model. See [[Recommendation assistant|Recommendation-assistant]].
 
 ## Data

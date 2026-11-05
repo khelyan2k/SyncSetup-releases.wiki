@@ -35,7 +35,7 @@ SyncSetup never hosts, modifies or repackages an installer.
 | Icon services | Only for a logo missing from the built-in pack and the PC |
 | Language model provider | **Only if you turn it on** (Settings › Assistant) |
 | Your GitHub Gist | **Only if you turn on online backup** |
-| GitHub, with the connection you already set up | Only if you connected GitHub: check whether you starred the SyncSetup repository (**My profile › Support SyncSetup**). No extra permission is asked; if your token doesn't allow it, a neutral link is shown instead |
+| GitHub, with the connection you already set up | Only if you connected GitHub: check whether you starred the SyncSetup repository (**Account › Support SyncSetup**). No extra permission is asked; if your token doesn't allow it, a neutral link is shown instead |
 
 Nothing else — no analytics, no tracking. The **recommendation assistant** (without a language model) and the **Bluetooth battery** readout work entirely on your PC and send nothing.
 

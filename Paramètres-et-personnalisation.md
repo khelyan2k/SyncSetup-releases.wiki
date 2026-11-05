@@ -24,7 +24,7 @@ Ouvrez les **Paramètres** avec `Ctrl` + `,`. La recherche en haut de la liste t
 
 - **Démarrage et arrière-plan** : lancer SyncSetup avec Windows, le garder dans la zone de notification, raccourcis Bureau et menu Démarrer, et le **tutoriel**.
 - **Performances** : **profil de performances** (Performances · Normal · Visuel / Confort), opérations en même temps (1 à 4), téléchargement direct, attente maximale de la vérification, effets de verre.
-- **Périphériques** : lecture de la batterie des manettes PlayStation en Bluetooth, alertes de batterie faible (jusqu'à quatre seuils), bulles de batterie. Voir [[Optimisation]].
+- **Périphériques** : lecture de la batterie des manettes PlayStation en Bluetooth, alertes de batterie faible (jusqu'à quatre seuils), notification à la connexion d'un appareil, bulles et icônes de batterie. Voir [[Optimisation]].
 - **Assistant** : bulle, historique des questions, et modèle de langue facultatif. Voir [[Assistant de recommandation|Assistant-de-recommandation]].
 
 ## Données
