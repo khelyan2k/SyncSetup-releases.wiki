@@ -41,7 +41,7 @@ Guides, answers and troubleshooting for SyncSetup.</p>
 
 SyncSetup is a free Windows 10 / 11 app that:
 
-- **installs** 478 hand-picked apps from their **official source** (winget or the Microsoft Store), plus any package from 11 package managers;
+- **installs** 479 hand-picked apps from their **official source** (winget or the Microsoft Store), plus any package from 11 package managers;
 - **updates** everything from one list — and checks that each update really worked;
 - **backs up** the settings of 76 browsers, apps and games, **without** passwords or cookies;
 - **moves** your whole setup to a new PC with profiles and a single export file;

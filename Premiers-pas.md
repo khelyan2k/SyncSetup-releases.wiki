@@ -28,7 +28,7 @@ La barre latérale a quatre groupes :
 |---|---|
 | **Logiciels** | Tableau de bord · Catalogue · Installés · Mises à jour · Paquets · Profils · Assistant |
 | **Ce PC** | Matériel · Optimisation · Sauvegardes |
-| **SyncSetup** | Compte · Nouveautés · Journal · Paramètres |
+| **SyncSetup** | Mon profil · Nouveautés · Journal · Paramètres |
 | **Du même créateur** | Logiciels de khelyan — les autres logiciels gratuits de l'auteur de SyncSetup |
 
 `Ctrl` + `1` … `9` ouvre les neuf premières pages, `Ctrl` + `F` cherche dans la page, `F1` affiche tous les raccourcis.

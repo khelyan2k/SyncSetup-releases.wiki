@@ -76,7 +76,7 @@ Ce que vous pouvez faire :
 
 ## Mettre à jour SyncSetup
 
-SyncSetup vérifie ses propres mises à jour. Dans **Paramètres › Mises à jour et versions**, vous choisissez si elles s'installent automatiquement, sont seulement proposées, ou sont désactivées. Chaque téléchargement est vérifié (SHA-512) avant d'être installé, et vous pouvez revenir à n'importe quelle version précédente depuis la même page.
+SyncSetup vérifie ses propres mises à jour. Dans **Paramètres › Mises à jour de SyncSetup**, vous choisissez si elles s'installent automatiquement, sont seulement proposées, ou sont désactivées. Chaque téléchargement est vérifié (SHA-512) avant d'être installé, et vous pouvez revenir à n'importe quelle version précédente depuis la même page.
 
 Après une mise à jour, une fenêtre **Quoi de neuf** présente les changements de la nouvelle version, **une seule fois**, au premier lancement (jamais après une première installation). Toutes les notes restent sur la page **Nouveautés**.
 

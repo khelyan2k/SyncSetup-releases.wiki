@@ -53,7 +53,7 @@ Oui, si la version est publiée sur winget : fiche du logiciel → versions. Vou
 <summary><b>Puis-je revenir à une ancienne version de SyncSetup ?</b></summary>
 <br />
 
-Oui : **Paramètres › Mises à jour et versions › Historique des versions**.
+Oui : **Paramètres › Mises à jour de SyncSetup › Historique des versions**.
 </details>
 
 <details>

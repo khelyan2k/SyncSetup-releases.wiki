@@ -76,7 +76,7 @@ What you can do:
 
 ## Updating SyncSetup
 
-SyncSetup checks for its own updates. In **Settings › Updates and versions** you choose whether updates are installed automatically, only offered, or turned off. Every download is verified (SHA-512) before it's installed, and you can go back to any previous version from the same page.
+SyncSetup checks for its own updates. In **Settings › SyncSetup updates** you choose whether updates are installed automatically, only offered, or turned off. Every download is verified (SHA-512) before it's installed, and you can go back to any previous version from the same page.
 
 After an update, a **What’s new** window lists the changes of the new version, **once**, on the first launch (never after a first install). All notes stay on the **What’s new** page.
 

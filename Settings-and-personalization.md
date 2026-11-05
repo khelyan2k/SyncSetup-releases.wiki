@@ -2,60 +2,41 @@
 
 ![Themes](https://raw.githubusercontent.com/khelyan2k/SyncSetup-releases/main/assets/screenshots/en/09-themes.png)
 
-Open **Settings** with `Ctrl` + `,`.
+Open **Settings** with `Ctrl` + `,`. The search at the top of the list finds a setting by its name or a common word (“autostart”, “controller”, “dark”), even with a typo, and shows how many settings it found in each section.
 
-## Appearance
+## Personalisation
 
 | Tab | What you can change |
 |---|---|
-| **Themes and colours** | 16 themes (dark, light, OLED, high contrast…), accent colour, your own themes — export and share them as `.synctheme` files |
+| **Themes and colours** | 16 themes (dark, light, OLED, high contrast…), accent colour, your own themes — exportable and shareable as `.synctheme` files |
 | **Components** | The look of buttons, cards, lists… |
-| **Layout and animations** | Density, animations, and the **performance profile** (Performance · Normal · Visual / Comfort) |
+| **Layout and animations** | Density, text size and animations |
 | **Accessibility** | High contrast, stronger keyboard focus, reduced animations |
-| **Language · Language** | **English** or **French** — interface, catalogue, release notes, Windows notifications, menus and dialogs |
+| **Langue · Language** | **French** or **English** — interface, catalogue, release notes, Windows notifications, menus and dialogs |
 
-## Notifications
+## Apps
 
-A notification centre inside the app, plus Windows notifications. Choose **which kinds** you want, set **quiet hours**, and set the **pending updates reminder** (at startup, every 2, 4 or 8 hours, or off).
+- **App installation**: official site or Microsoft Store by default; **silent** installs, updates and uninstalls (default) or **with the installer window**.
+- **Automatic updates**: check and install on an interval or a schedule, with conditions. See [[Updates]].
+- **Notifications**: **which types** you want, **quiet hours**, sound, and the **reminder for pending updates** (at startup, every 2, 4 or 8 hours, or never).
 
-**Low battery (Bluetooth)**: alert thresholds for devices that report their battery to Windows (20 % and 10 % by default, up to four thresholds between 1 and 95 %). See [Optimization › Hardware](https://github.com/khelyan2k/SyncSetup-releases/wiki/Optimization#hardware).
+## Behaviour
 
-**Battery bubbles (Bluetooth)**: show them, grouped or one per device, and choose the devices. See [Optimization › Bluetooth](https://github.com/khelyan2k/SyncSetup-releases/wiki/Optimization#bluetooth).
+- **Startup and background**: start SyncSetup with Windows, keep it in the notification area, Desktop and Start menu shortcuts, and the **tutorial**.
+- **Performance**: **performance profile** (Performance · Normal · Visual / Comfort), operations at the same time (1 to 4), direct download, maximum verification wait, glass effects.
+- **Devices**: battery reading for PlayStation controllers over Bluetooth, low battery alerts (up to four thresholds), battery bubbles. See [[Optimization]].
+- **Assistant**: bubble, question history and the optional language model. See [[Recommendation assistant|Recommendation-assistant]].
 
-## Updates and versions
+## Data
 
-- **Software installation**: official site or Microsoft Store by default; installs, updates and uninstalls **silent** (default) or **with the installer's window** so you pick its options yourself. Automatic maintenance always stays silent.
-- **SyncSetup updates**: installed automatically, only offered, or off.
-- **Version history**: install any previous version of SyncSetup — your data is backed up first.
+- **Backups**: locations, automatic backup, retention, optional GitHub backup, configuration import / export, automatic backups of SyncSetup's data. See [[Backups and transfer|Backups-and-transfer]].
+- **Privacy**: what SyncSetup keeps on this PC with its real size, clearing caches, and the list of what goes over the Internet.
 
-## Scheduled maintenance
+## SyncSetup
 
-Automatic update checks and installs, on an interval or a schedule. See [[Updates]].
-
-## Account
-
-Optional online backup to a secret GitHub Gist. See [[Backups and transfer|Backups-and-transfer]].
-
-## Import / export
-
-Export or import **just the settings**, **everything**, or a selection — with a preview before anything is applied. **Export all SyncSetup data** creates one `.zip` with your whole configuration and app backups.
-
-## Startup and shortcuts
-
-Start SyncSetup with Windows, keep it in the notification area when you close the window, Desktop and Start menu shortcuts (the choices made in the installer, changeable here), and the **tutorial** (start it again or resume where you left it).
-
-## Administrator rights
-
-By default SyncSetup runs with your normal rights and Windows asks when an installer needs more. Turn on administrator mode to confirm **once** (SyncSetup then starts through a Windows scheduled task) and avoid repeated prompts. It never bypasses Windows' security prompt — you approve it.
-
-## System
-
-Version information, diagnostics, and **SyncSetup maintenance**:
-
-- **Repair SyncSetup** — checks and fixes its data, settings, files, caches, winget and Windows integration.
-- **Reset SyncSetup** — back to default settings, or erase all data (a backup is made first).
-- **Component status** — the real state of each part of SyncSetup (Windows and PowerShell, catalogue, winget, updates, Bluetooth…), with the reason and **Check again**. If an essential part is down, a **Degraded operation** banner says so.
-- **Recommendation assistant** — show or hide its bubble, reset its position, keep or not the history of your questions (stored on this PC only), and clear it. See [[Recommendation assistant|Recommendation-assistant]].
+- **SyncSetup updates**: installed automatically, only offered, or off; **version history** to install any previous version (your data is backed up first).
+- **Administrator rights**: by default SyncSetup runs with your normal rights and Windows asks when an installer needs it. Administrator mode is confirmed **once** (a Windows scheduled task).
+- **System**: version, diagnostics, **Component status** (the real state of each part of SyncSetup, with the reason and **Check again**), **Repair SyncSetup** and **Reset SyncSetup** (a backup is made first).
 
 ## Keyboard shortcuts
 

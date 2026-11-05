@@ -4,7 +4,7 @@
 
 ## The catalogue
 
-**478 hand-picked apps**, each with a description, rating, publisher and official links, sorted into 40 categories and 7 groups: Internet and communication (browsers, messaging, VPNs, cloud storage…), Media and creation (films and series, music, video editing, streaming, photos, 3D…), Work and study (office, PDF, notes, AI…), Games (games, launchers, gamer tools, emulation, mods), Development (tools, components and runtimes) and System and security (antivirus, passwords, drivers, peripherals, files, drives…).
+**479 hand-picked apps**, each with a description, rating, publisher and official links, sorted into 40 categories and 7 groups: Internet and communication (browsers, messaging, VPNs, cloud storage…), Media and creation (films and series, music, video editing, streaming, photos, 3D…), Work and study (office, PDF, notes, AI…), Games (games, launchers, gamer tools, emulation, mods), Development (tools, components and runtimes) and System and security (antivirus, passwords, drivers, peripherals, files, drives…).
 
 - **Search** with `Ctrl` + `F` (accents don't matter).
 - **Filter** by group (Internet and communication, Media and creation, Work and study, Games, Development, System and security), then by one of its categories — 40 in all, each with its number of apps; an app can sit in several (OBS: streaming and video editing). Also filter by state (installed, not installed, update available…), and switch between grid and list.
@@ -32,7 +32,7 @@ Every result is **checked afterwards**: an app is reported as installed only onc
 
 ## Official site or Microsoft Store
 
-23 apps exist both from the publisher and from the Microsoft Store (verified publisher). When you install one, SyncSetup asks which edition you want, and can remember your choice (**Settings › Updates and versions › Software installation**). The Store edition is detected even if you installed it yourself.
+23 apps exist both from the publisher and from the Microsoft Store (verified publisher). When you install one, SyncSetup asks which edition you want, and can remember your choice (**Settings › Software installation**). The Store edition is detected even if you installed it yourself.
 
 ## Versions and channels
 

@@ -52,7 +52,7 @@ When updates are waiting, SyncSetup can remind you: **at startup**, then **every
 
 ## Scheduled maintenance
 
-Let SyncSetup do it for you, in **Settings › Scheduled maintenance**:
+Let SyncSetup do it for you, in **Settings › Automatic updates**:
 
 - check for updates and install them automatically, on an **interval** or a **schedule** (days and time);
 - for **all apps**, **all except…** or **only…** the apps you pick;

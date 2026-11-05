@@ -52,7 +52,7 @@ Quand des mises à jour attendent, SyncSetup peut vous le rappeler : **au démar
 
 ## Maintenance planifiée
 
-Laissez SyncSetup s'en occuper, dans **Paramètres › Maintenance planifiée** :
+Laissez SyncSetup s'en occuper, dans **Paramètres › Mises à jour automatiques** :
 
 - vérification et installation automatiques des mises à jour, à **intervalle** régulier ou selon un **planning** (jours et heure) ;
 - pour **tous les logiciels**, **tous sauf…** ou **seulement…** ceux que vous choisissez ;

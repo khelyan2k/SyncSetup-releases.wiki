@@ -2,60 +2,41 @@
 
 ![Thèmes](https://raw.githubusercontent.com/khelyan2k/SyncSetup-releases/main/assets/screenshots/fr/09-themes.png)
 
-Ouvrez les **Paramètres** avec `Ctrl` + `,`.
+Ouvrez les **Paramètres** avec `Ctrl` + `,`. La recherche en haut de la liste trouve un réglage par son nom ou par un mot courant (« autostart », « manette », « sombre »), même avec une faute de frappe, et indique combien de réglages elle a trouvés dans chaque section.
 
-## Apparence
+## Personnalisation
 
 | Onglet | Ce que vous pouvez changer |
 |---|---|
 | **Thèmes et couleurs** | 16 thèmes (sombres, clairs, OLED, contraste élevé…), couleur d'accent, vos propres thèmes — exportables et partageables en fichiers `.synctheme` |
 | **Composants** | L'apparence des boutons, cartes, listes… |
-| **Mise en page et animations** | Densité, animations, et le **profil de performances** (Performances · Normal · Visuel / Confort) |
+| **Mise en page et animations** | Densité, taille du texte et animations |
 | **Accessibilité** | Contraste élevé, focus clavier renforcé, animations réduites |
 | **Langue · Language** | **Français** ou **anglais** — interface, catalogue, notes de version, notifications Windows, menus et dialogues |
 
-## Notifications
+## Logiciels
 
-Un centre de notifications dans l'application, plus les notifications Windows. Choisissez **quels types** vous voulez, des **heures calmes**, et le **rappel des mises à jour en attente** (au démarrage, toutes les 2, 4 ou 8 heures, ou jamais).
+- **Installation des logiciels** : site officiel ou Microsoft Store par défaut ; installations, mises à jour et désinstallations **silencieuses** (par défaut) ou **avec la fenêtre de l'installateur**.
+- **Mises à jour automatiques** : vérification et installation à intervalle ou selon un planning, avec leurs conditions. Voir [[Mises à jour|Mises-à-jour]].
+- **Notifications** : **quels types** vous voulez, **heures calmes**, son, et **rappel des mises à jour en attente** (au démarrage, toutes les 2, 4 ou 8 heures, ou jamais).
 
-**Batterie faible (Bluetooth)** : seuils d'alerte pour les appareils qui transmettent leur batterie à Windows (20 % et 10 % par défaut, jusqu'à quatre seuils entre 1 et 95 %). Voir [Optimisation › Matériel](https://github.com/khelyan2k/SyncSetup-releases/wiki/Optimisation#matériel).
+## Fonctionnement
 
-**Bulles de batterie (Bluetooth)** : les afficher, regroupées ou une par appareil, et choisir les appareils. Voir [Optimisation › Bluetooth](https://github.com/khelyan2k/SyncSetup-releases/wiki/Optimisation#bluetooth).
+- **Démarrage et arrière-plan** : lancer SyncSetup avec Windows, le garder dans la zone de notification, raccourcis Bureau et menu Démarrer, et le **tutoriel**.
+- **Performances** : **profil de performances** (Performances · Normal · Visuel / Confort), opérations en même temps (1 à 4), téléchargement direct, attente maximale de la vérification, effets de verre.
+- **Périphériques** : lecture de la batterie des manettes PlayStation en Bluetooth, alertes de batterie faible (jusqu'à quatre seuils), bulles de batterie. Voir [[Optimisation]].
+- **Assistant** : bulle, historique des questions, et modèle de langue facultatif. Voir [[Assistant de recommandation|Assistant-de-recommandation]].
 
-## Mises à jour et versions
+## Données
 
-- **Installation des logiciels** : site officiel ou Microsoft Store par défaut ; installations, mises à jour et désinstallations **silencieuses** (par défaut) ou **avec la fenêtre de l'installateur** pour choisir vous-même ses options. La maintenance automatique reste toujours silencieuse.
-- **Mises à jour de SyncSetup** : installées automatiquement, seulement proposées, ou désactivées.
-- **Historique des versions** : installez n'importe quelle version précédente de SyncSetup — vos données sont sauvegardées avant.
+- **Sauvegardes** : emplacements, sauvegarde automatique, conservation, sauvegarde GitHub facultative, import / export de la configuration, sauvegardes automatiques des données de SyncSetup. Voir [[Sauvegardes et transfert|Sauvegardes-et-transfert]].
+- **Confidentialité** : ce que SyncSetup garde sur ce PC avec la taille réelle, effacement des caches, et la liste de ce qui passe par Internet. Voir [[Confidentialité et sécurité|Confidentialité-et-sécurité]].
 
-## Maintenance planifiée
+## SyncSetup
 
-Vérification et installation automatiques des mises à jour, à intervalle ou selon un planning. Voir [[Mises à jour|Mises-à-jour]].
-
-## Compte
-
-Sauvegarde en ligne facultative dans un Gist GitHub secret. Voir [[Sauvegardes et transfert|Sauvegardes-et-transfert]].
-
-## Import / export
-
-Exportez ou importez **les paramètres seuls**, **tout**, ou une sélection — avec un aperçu avant d'appliquer quoi que ce soit. **Exporter toutes les données de SyncSetup** crée un seul `.zip` avec toute votre configuration et vos sauvegardes de logiciels.
-
-## Démarrage et raccourcis
-
-Lancer SyncSetup avec Windows, le garder dans la zone de notification quand vous fermez la fenêtre, raccourcis Bureau et menu Démarrer (les choix faits dans l'installateur, modifiables ici), et le **tutoriel** (le relancer ou le reprendre là où vous l'avez laissé).
-
-## Droits administrateur
-
-Par défaut, SyncSetup tourne avec vos droits normaux et Windows demande l'autorisation quand un installateur en a besoin. Activez le mode administrateur pour confirmer **une seule fois** (SyncSetup démarre ensuite via une tâche planifiée Windows) et éviter les demandes répétées. Il ne contourne jamais l'invite de sécurité de Windows : c'est vous qui l'approuvez.
-
-## Système
-
-Informations de version, diagnostic, et **Entretien de SyncSetup** :
-
-- **Réparer SyncSetup** — vérifie et corrige ses données, paramètres, fichiers, caches, winget et l'intégration à Windows.
-- **Réinitialiser SyncSetup** — revenir aux réglages par défaut, ou effacer toutes les données (une sauvegarde est faite avant).
-- **État des composants** — l'état réel de chaque partie de SyncSetup (Windows et PowerShell, catalogue, winget, mises à jour, Bluetooth…), avec la raison et **Revérifier**. Si une partie indispensable est en panne, un bandeau **Fonctionnement dégradé** le signale.
-- **Assistant de recommandation** — afficher ou masquer sa bulle, la replacer, garder ou non l'historique de vos questions (sur ce PC seulement), et l'effacer. Voir [[Assistant de recommandation|Assistant-de-recommandation]].
+- **Mises à jour de SyncSetup** : installées automatiquement, seulement proposées, ou désactivées ; **historique des versions** pour installer n'importe quelle version précédente (vos données sont sauvegardées avant).
+- **Droits administrateur** : par défaut, SyncSetup tourne avec vos droits normaux et Windows demande l'autorisation quand un installateur en a besoin. Le mode administrateur se confirme **une seule fois** (tâche planifiée Windows).
+- **Système** : version, diagnostic, **État des composants** (l'état réel de chaque partie de SyncSetup, avec la raison et **Revérifier**), **Réparer SyncSetup** et **Réinitialiser SyncSetup** (une sauvegarde est faite avant).
 
 ## Raccourcis clavier
 

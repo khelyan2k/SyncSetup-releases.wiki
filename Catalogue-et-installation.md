@@ -4,7 +4,7 @@
 
 ## Le catalogue
 
-**478 logiciels choisis**, chacun avec une description, une note, son éditeur et ses liens officiels, classés en 40 catégories et 7 groupes : Internet et communication (navigateurs, messagerie, VPN, stockage en ligne…), Multimédia et création (films et séries, musique, montage vidéo, streaming, photo, 3D…), Travail et études (bureautique, PDF, notes, IA…), Jeux (jeux, lanceurs, outils pour joueurs, émulation, mods), Développement (outils, composants et runtimes) et Système et sécurité (antivirus, mots de passe, pilotes, périphériques, fichiers, disques…).
+**479 logiciels choisis**, chacun avec une description, une note, son éditeur et ses liens officiels, classés en 40 catégories et 7 groupes : Internet et communication (navigateurs, messagerie, VPN, stockage en ligne…), Multimédia et création (films et séries, musique, montage vidéo, streaming, photo, 3D…), Travail et études (bureautique, PDF, notes, IA…), Jeux (jeux, lanceurs, outils pour joueurs, émulation, mods), Développement (outils, composants et runtimes) et Système et sécurité (antivirus, mots de passe, pilotes, périphériques, fichiers, disques…).
 
 - **Recherchez** avec `Ctrl` + `F` (les accents ne comptent pas).
 - **Filtrez** par groupe (Internet et communication, Multimédia et création, Travail et études, Jeux, Développement, Système et sécurité), puis par l'une de ses catégories — 40 au total, chacune avec son nombre de logiciels ; un logiciel peut être dans plusieurs (OBS : streaming et montage vidéo). Filtrez aussi par état (installé, non installé, mise à jour disponible…), en grille ou en liste.
@@ -32,7 +32,7 @@ Chaque résultat est **vérifié après coup** : un logiciel n'est annoncé inst
 
 ## Site officiel ou Microsoft Store
 
-23 logiciels existent à la fois chez l'éditeur et sur le Microsoft Store (éditeur vérifié). À l'installation, SyncSetup vous demande quelle édition vous voulez et peut retenir votre choix (**Paramètres › Mises à jour et versions › Installation des logiciels**). L'édition Store est détectée même si vous l'avez installée vous-même.
+23 logiciels existent à la fois chez l'éditeur et sur le Microsoft Store (éditeur vérifié). À l'installation, SyncSetup vous demande quelle édition vous voulez et peut retenir votre choix (**Paramètres › Installation des logiciels**). L'édition Store est détectée même si vous l'avez installée vous-même.
 
 ## Versions et canaux
 

@@ -53,7 +53,7 @@ Yes, when the version is published on winget: open the app's page → versions. 
 <summary><b>Can I go back to an older version of SyncSetup?</b></summary>
 <br />
 
-Yes: **Settings › Updates and versions › Version history**.
+Yes: **Settings › SyncSetup updates › Version history**.
 </details>
 
 <details>
