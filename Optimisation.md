@@ -36,7 +36,7 @@ La page **Matériel** affiche vos composants (processeur, carte graphique, mémo
 - **Bulles de batterie** (facultatives, à activer directement sur la page **Matériel** ou dans le **Bluetooth** du tableau de bord ; plus de choix dans **Paramètres › Périphériques**) :
   - **Bulle flottante** : une petite fenêtre au-dessus des autres, jeux compris, qui ne prend **jamais le focus** ; regroupée ou une par appareil, à placer où vous voulez (position retenue). « — » si la batterie n'est pas transmise, « ~ » devant une dernière valeur connue.
   - **Icône près de l'horloge** : une petite icône avec le pourcentage, par appareil connecté, comme un logiciel en arrière-plan. Windows peut la ranger dans les icônes cachées ; aucune application ne peut l'empêcher : faites-la glisser à côté de l'horloge, une seule fois.
-- **Couleur de la manette** (DualSense, DualSense Edge, DualShock 4 connectées) : bouton **Couleur** sur la page **Matériel**. La manette ne retient pas sa couleur : elle la garde jusqu'à son extinction, et SyncSetup la lui renvoie à chaque connexion s'il est ouvert ou en arrière-plan. Un jeu ou Steam peut la remplacer pendant qu'il tourne.
+- **Couleur de la manette** (DualSense, DualSense Edge, DualShock 4 connectées) : bouton **Couleur** sur la page **Matériel** ; avec **Autre**, la manette change en direct pendant le réglage. La manette ne retient pas sa couleur : elle la garde jusqu'à son extinction, et SyncSetup la lui renvoie à chaque connexion s'il est ouvert ou en arrière-plan. Un jeu ou Steam peut la remplacer pendant qu'il tourne.
 
 ## Bluetooth
 

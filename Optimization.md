@@ -36,7 +36,7 @@ The **Hardware** page shows your components (processor, graphics card, memory, d
 - **Battery bubbles** (optional, turned on directly on the **Hardware** page or in the dashboard's **Bluetooth** panel; more options in **Settings › Devices**):
   - **Floating bubble**: a small window above the others, games included, that **never takes focus**; grouped or one per device, placed wherever you want (position remembered). “—” if the battery is not reported, “~” before a last known value.
   - **Icon near the clock**: a small icon with the percentage, per connected device, like a background app. Windows may put it among the hidden icons, and no app can prevent that: drag it next to the clock, once.
-- **Controller colour** (connected DualSense, DualSense Edge, DualShock 4): **Colour** button on the **Hardware** page. The controller doesn't remember its colour: it keeps it until it is turned off, and SyncSetup sends it again at each connection when it is open or in the background. A game or Steam can replace it while running.
+- **Controller colour** (connected DualSense, DualSense Edge, DualShock 4): **Colour** button on the **Hardware** page; with **Other**, the controller changes live while you adjust. The controller doesn't remember its colour: it keeps it until it is turned off, and SyncSetup sends it again at each connection when it is open or in the background. A game or Steam can replace it while running.
 
 ## Bluetooth
 
